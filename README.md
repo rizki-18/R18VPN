@@ -11,7 +11,8 @@ Aplikasi tunneling Android untuk SSH dan Xray dalam satu aplikasi. Config awal k
 - **Tools Uji Bug**: testing bug dalam jumlah masal, cara kerjanya sama seperti mencoba bug satu persatu di aplikasi tunneling.
 - Import/Expor config lewat file (`.r18`, tersimpan di `Download/R18VPN`) dan clipboard, dengan pilihan **Lock** (terenkripsi, tidak bisa dilihat/diedit, masa aktif diatur pembuat, config expired tidak bisa dipakai/diimpor) atau **Unlock**.
 - Tes Ping semua config di jalur aslinya, Per-app Proxy, notifikasi status dengan tombol Putuskan, uji kecepatan, tema warna, catatan per config.
-- Tampilan rapi: log berwarna per jenis pesan, editor config bertahap (kolom penting di atas, lanjutan dilipat), menu samping berkelompok, dan animasi halus.
+- Tampilan rapi: menu samping tanpa kolom dengan simbol yang jelas, editor config ringkas bertahap (kolom penting di atas, lanjutan dilipat), log berwarna, dan animasi halus.
+- Log otomatis mulai lagi sesudah 50 baris; banner server tanpa baris kosong, warna `(ms)` mengikuti hasil ping, dan akun SSH salah/expired langsung berhenti dengan pesan jelas.
 - Host to IP, What's my IP, Payload Gen (WebSocket, Enhanced, WebSocket+Enhanced, dan versi split).
 - Cek update otomatis dari GitHub Releases, Bagikan Aplikasi, dan Lapor Bug.
 - Backup & Restore config terenkripsi password.
