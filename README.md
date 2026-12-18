@@ -1,6 +1,6 @@
 # R18VPN
 
-Aplikasi tunneling Android untuk SSH, Xray, SlowDNS, dan UDP Custom dalam satu aplikasi. Config awal kosong — isi dengan akun dan config kamu sendiri.
+Aplikasi tunneling Android untuk SSH dan Xray dalam satu aplikasi. Config awal kosong — isi dengan akun dan config kamu sendiri.
 
 **Unduh:** [GitHub Releases](https://github.com/rizki-18/R18VPN/releases) — selalu ambil APK dari halaman rilis ini.
 
@@ -8,8 +8,6 @@ Aplikasi tunneling Android untuk SSH, Xray, SlowDNS, dan UDP Custom dalam satu a
 
 - **SSH** port 80 (Payload + Bug/Proxy + SNI, payload WebSocket dan Enhanced) dan port 443 (SNI saja).
 - **Xray** VMess / VLESS / Trojan (WS, TCP, gRPC, HTTPUpgrade, XHTTP; TLS dan non-TLS), impor dari link, bisa diedit per jenis.
-- **SlowDNS** (dnstt): NS, kunci publik server, resolver otomatis atau manual.
-- **UDP Custom** dengan port bebas.
 - **Tools Uji Bug**: testing bug dalam jumlah masal, cara kerjanya sama seperti mencoba bug satu persatu di aplikasi tunneling.
 - Import/Expor config lewat file (`.r18`, tersimpan di `Download/R18VPN`) dan clipboard, dengan pilihan **Lock** (terenkripsi, tidak bisa dilihat/diedit, masa aktif diatur pembuat, config expired tidak bisa dipakai/diimpor) atau **Unlock**.
 - Tes Ping semua config di jalur aslinya, Per-app Proxy, notifikasi status dengan tombol Putuskan, uji kecepatan, tema warna, catatan per config.
@@ -28,7 +26,6 @@ Update berikutnya cukup install APK baru menimpa yang lama; config tersimpan tid
 ## Kredit inti
 
 - Xray-core (MPL-2.0)
-- dnstt
 - hev-socks5-tunnel
 - sshj
 
