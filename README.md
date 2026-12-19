@@ -14,7 +14,7 @@ Aplikasi tunneling Android untuk SSH dan Xray dalam satu aplikasi. Config awal k
 - Tes Ping semua config di jalur aslinya, Per-app Proxy, notifikasi status dengan tombol Putuskan, uji kecepatan, tema warna, catatan per config.
 - Tampilan rapi: menu samping tanpa kolom dengan simbol yang jelas, editor config ringkas bertahap (kolom penting di atas, lanjutan dilipat), log berwarna, dan animasi halus.
 - Log otomatis mulai lagi sesudah 50 baris; banner server tanpa baris kosong, warna `(ms)` mengikuti hasil ping, log config terkunci tampil bersih tanpa titik-titik, dan akun SSH salah/expired langsung berhenti dengan pesan jelas lalu Disconnected. Respon server dan link banner tampil utuh, isi config terkunci tetap tersembunyi, dan baris Sending Payload log terkunci tampil tanpa titik dua tertinggal, dan link banner tampil utuh dengan garis miring dua.
-- DNS bawaan berotasi otomatis (1.1.1.1, 1.0.0.1, 8.8.8.8, 8.8.4.4) bila DNS utama mati atau lambat; isi manual di Settings tetap dihormati. Ada juga sakelar TCP No Delay dan bantuan contoh pengisian di editor config.
+- DNS bawaan berotasi otomatis (1.1.1.1, 1.0.0.1, 8.8.8.8, 8.8.4.4) bila DNS utama mati atau lambat; isi manual di Settings tetap dihormati. Ada juga sakelar TCP No Delay dan bantuan contoh pengisian di editor config (isi bantuan tampil penuh dalam bahasa Inggris saat mode Inggris dipilih).
 - Host to IP, What's my IP, Payload Gen (WebSocket, Enhanced, WebSocket+Enhanced, dan versi split).
 - Cek update otomatis dari GitHub Releases, Bagikan Aplikasi, dan Lapor Bug.
 - Backup & Restore config terenkripsi password.
