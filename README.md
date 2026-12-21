@@ -2,7 +2,7 @@
 
 Aplikasi tunneling Android untuk SSH dan Xray dalam satu aplikasi. Config awal kosong — isi dengan akun dan config kamu sendiri.
 
-**Versi terbaru: v1.6.48** — **Unduh:** [GitHub Releases](https://github.com/rizki-18/R18VPN/releases) — selalu ambil APK dari halaman rilis ini.
+**Versi terbaru: v1.6.49** — **Unduh:** [GitHub Releases](https://github.com/rizki-18/R18VPN/releases) — selalu ambil APK dari halaman rilis ini.
 
 ## Fitur
 
@@ -11,7 +11,7 @@ Aplikasi tunneling Android untuk SSH dan Xray dalam satu aplikasi. Config awal k
 - **Folder config**: config bisa dikelompokkan dalam tab folder, misalnya SSH, Xray, dan Edukasi; tekan lama config untuk memindahkannya ke folder lain.
 - **Tools Uji Bug**: testing bug dalam jumlah masal dengan ceklis Payload Custom, WS, WS Enhanced, WS Enhanced+Split, dan SNI; bug hidup bila banner SSH keluar.
 - **Subdomain Finder**: cari subdomain dari domain utama, semua yang punya IP ditampilkan lengkap dengan angka responnya, bisa dikirim ke Tools Uji Bug.
-- Import/Expor config lewat file (`.r18`, tersimpan di `Download/R18VPN`) dan clipboard, dengan pilihan **Lock** (terenkripsi, tidak bisa dilihat/diedit, masa aktif diatur pembuat, config expired tidak bisa dipakai/diimpor) atau **Unlock**.
+- Impor/Expor config lewat file (`.r18`, tersimpan di `Download/R18VPN`) dan clipboard, dengan pilihan **Lock** (terenkripsi dan bertanda tangan digital pembuatnya, tidak bisa dilihat/diedit, masa aktif diatur pembuat, config expired atau diubah isinya tidak bisa dipakai/diimpor) atau **Unlock**.
 - Tes Ping semua config di jalur aslinya, Per-app Proxy, notifikasi status dengan tombol Putuskan, uji kecepatan, tema warna, catatan per config.
 - Sub-status alasan reconnect/berhenti di bawah header dan di notifikasi (mis. jaringan berubah, server tidak menjawab, akun ditolak atau expired) dengan hitung mundur jeda reconnect; tampil sama untuk config Lock dan Unlock, isi config Lock tetap tersembunyi di log.
 - Tampilan rapi: menu samping tanpa kolom dengan simbol yang jelas, editor config ringkas bertahap (kolom penting di atas, lanjutan dilipat), log berwarna, dan animasi halus.
@@ -23,6 +23,7 @@ Aplikasi tunneling Android untuk SSH dan Xray dalam satu aplikasi. Config awal k
 - **Auto SlowDNS**: editor SlowDNS punya mode Otomatis/Manual; mode Otomatis memilih sumber resolver Keduanya/DNS Provider/Publik dan memindai resolver+qtype tercepat tiap connect, dengan log penjelasan bila gagal.
 - Cek update otomatis dari GitHub Releases, Bagikan Aplikasi, dan Lapor Bug.
 - Backup & Restore config terenkripsi password.
+- Perbaikan menyeluruh v1.6.49: ganti config tanpa celah trafik di luar VPN, ShareNet wajib password, SOCKS lokal ber-token per sesi, masking log Lock lebih rapat, istilah dan Pengaturan berkelompok yang rapi, Subdomain Finder berbatas dan bisa dibatalkan.
 
 ## Cara install
 
