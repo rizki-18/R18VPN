@@ -2,7 +2,7 @@
 
 Aplikasi tunneling Android untuk SSH dan Xray dalam satu aplikasi. Config awal kosong — isi dengan akun dan config kamu sendiri.
 
-**Versi terbaru: v1.6.44** — **Unduh:** [GitHub Releases](https://github.com/rizki-18/R18VPN/releases) — selalu ambil APK dari halaman rilis ini.
+**Versi terbaru: v1.6.45** — **Unduh:** [GitHub Releases](https://github.com/rizki-18/R18VPN/releases) — selalu ambil APK dari halaman rilis ini.
 
 ## Fitur
 
@@ -13,6 +13,7 @@ Aplikasi tunneling Android untuk SSH dan Xray dalam satu aplikasi. Config awal k
 - **Subdomain Finder**: cari subdomain dari domain utama, semua yang punya IP ditampilkan lengkap dengan angka responnya, bisa dikirim ke Tools Uji Bug.
 - Import/Expor config lewat file (`.r18`, tersimpan di `Download/R18VPN`) dan clipboard, dengan pilihan **Lock** (terenkripsi, tidak bisa dilihat/diedit, masa aktif diatur pembuat, config expired tidak bisa dipakai/diimpor) atau **Unlock**.
 - Tes Ping semua config di jalur aslinya, Per-app Proxy, notifikasi status dengan tombol Putuskan, uji kecepatan, tema warna, catatan per config.
+- Sub-status alasan reconnect/berhenti di bawah header dan di notifikasi (mis. jaringan berubah, server tidak menjawab, akun ditolak atau expired) dengan hitung mundur jeda reconnect; tampil sama untuk config Lock dan Unlock, isi config Lock tetap tersembunyi di log.
 - Tampilan rapi: menu samping tanpa kolom dengan simbol yang jelas, editor config ringkas bertahap (kolom penting di atas, lanjutan dilipat), log berwarna, dan animasi halus.
 - Log otomatis mulai lagi sesudah 50 baris; banner server tanpa baris kosong, warna `(ms)` mengikuti hasil ping, log config terkunci tampil bersih tanpa titik-titik, dan akun SSH salah/expired langsung berhenti dengan pesan jelas lalu Disconnected. Respon server dan link banner tampil utuh, isi config terkunci tetap tersembunyi, dan baris Sending Payload log terkunci tampil tanpa titik dua tertinggal, dan link banner tampil utuh dengan garis miring dua.
 - DNS bawaan berotasi otomatis (1.1.1.1, 1.0.0.1, 8.8.8.8, 8.8.4.4) bila DNS utama mati atau lambat; isi manual di Settings tetap dihormati. Ada juga sakelar TCP No Delay dan bantuan contoh pengisian di editor config (isi bantuan tampil penuh dalam bahasa Inggris saat mode Inggris dipilih).
