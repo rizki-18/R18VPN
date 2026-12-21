@@ -2,7 +2,7 @@
 
 Aplikasi tunneling Android untuk SSH dan Xray dalam satu aplikasi. Config awal kosong — isi dengan akun dan config kamu sendiri.
 
-**Versi terbaru: v1.6.45** — **Unduh:** [GitHub Releases](https://github.com/rizki-18/R18VPN/releases) — selalu ambil APK dari halaman rilis ini.
+**Versi terbaru: v1.6.48** — **Unduh:** [GitHub Releases](https://github.com/rizki-18/R18VPN/releases) — selalu ambil APK dari halaman rilis ini.
 
 ## Fitur
 
@@ -18,7 +18,9 @@ Aplikasi tunneling Android untuk SSH dan Xray dalam satu aplikasi. Config awal k
 - Log otomatis mulai lagi sesudah 50 baris; banner server tanpa baris kosong, warna `(ms)` mengikuti hasil ping, log config terkunci tampil bersih tanpa titik-titik, dan akun SSH salah/expired langsung berhenti dengan pesan jelas lalu Disconnected. Respon server dan link banner tampil utuh, isi config terkunci tetap tersembunyi, dan baris Sending Payload log terkunci tampil tanpa titik dua tertinggal, dan link banner tampil utuh dengan garis miring dua.
 - DNS bawaan berotasi otomatis (1.1.1.1, 1.0.0.1, 8.8.8.8, 8.8.4.4) bila DNS utama mati atau lambat; isi manual di Settings tetap dihormati. Ada juga sakelar TCP No Delay dan bantuan contoh pengisian di editor config (isi bantuan tampil penuh dalam bahasa Inggris saat mode Inggris dipilih).
 - VPN berjalan IPv4 saja: IPv6 tidak diumumkan ke HP, jadi Chrome langsung memakai IPv4 dan situs seperti GitHub dan Google termuat utuh, tidak menggantung di jalur IPv6 yang tidak terjangkau.
-- Host to IP, What's my IP, Payload Gen (WebSocket, Enhanced, WebSocket+Enhanced, dan versi split).
+- Kartu status di atas log: nama config, durasi terhubung, ping terakhir, grafik kecepatan, laju dan total Unduh/Unggah. Log bisa difilter (Semua/Lolos/Awas/Gagal), dicari, dan ukuran fontnya diatur di Settings.
+- **DNS Tester**: uji kecepatan resolver DNS dan pakai yang tercepat ke Settings. **Cek Host & Port**: resolusi IP plus uji TCP dan TLS/SNI. Bug hidup tercepat dari Tools Uji Bug dan hasil Payload Gen bisa langsung jadi config baru. What's my IP menampilkan ISP/kota/negara dan peringatan bila IP tunnel sama dengan IP asli.
+- **Auto SlowDNS**: editor SlowDNS punya mode Otomatis/Manual; mode Otomatis memilih sumber resolver Keduanya/DNS Provider/Publik dan memindai resolver+qtype tercepat tiap connect, dengan log penjelasan bila gagal.
 - Cek update otomatis dari GitHub Releases, Bagikan Aplikasi, dan Lapor Bug.
 - Backup & Restore config terenkripsi password.
 
