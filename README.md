@@ -2,7 +2,7 @@
 
 Aplikasi tunneling Android untuk SSH dan Xray dalam satu aplikasi. Config awal kosong — isi dengan akun dan config kamu sendiri.
 
-**Versi terbaru: v1.6.49** — **Unduh:** [GitHub Releases](https://github.com/rizki-18/R18VPN/releases) — selalu ambil APK dari halaman rilis ini.
+**Versi terbaru: v1.6.50** — **Unduh:** [GitHub Releases](https://github.com/rizki-18/R18VPN/releases) — selalu ambil APK dari halaman rilis ini.
 
 ## Fitur
 
@@ -23,6 +23,7 @@ Aplikasi tunneling Android untuk SSH dan Xray dalam satu aplikasi. Config awal k
 - **Auto SlowDNS**: editor SlowDNS punya mode Otomatis/Manual; mode Otomatis memilih sumber resolver Keduanya/DNS Provider/Publik dan memindai resolver+qtype tercepat tiap connect, dengan log penjelasan bila gagal.
 - Cek update otomatis dari GitHub Releases, Bagikan Aplikasi, dan Lapor Bug.
 - Backup & Restore config terenkripsi password.
+- Baru v1.6.50: editor SlowDNS punya kolom Port DNS (bawaan 53; port khusus wajib mode Manual dengan IP server tujuan), tanda mata untuk melihat/menyalin Key SlowDNS dan semua kolom password, dan badge versi menampilkan nomor build.
 - Perbaikan menyeluruh v1.6.49: ganti config tanpa celah trafik di luar VPN, ShareNet wajib password, SOCKS lokal ber-token per sesi, masking log Lock lebih rapat, istilah dan Pengaturan berkelompok yang rapi, Subdomain Finder berbatas dan bisa dibatalkan.
 
 ## Cara install
