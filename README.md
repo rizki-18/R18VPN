@@ -2,7 +2,7 @@
 
 Aplikasi tunneling Android untuk SSH, Xray, dan SlowDNS dalam satu aplikasi. Config awal kosong — isi dengan akun dan config kamu sendiri.
 
-**Versi terbaru: v1.6.56 (build 104)** — **Unduh:** [GitHub Releases](https://github.com/rizki-18/R18VPN/releases) — selalu ambil APK dari halaman rilis ini.
+**Versi terbaru: v1.6.57 (build 105)** — **Unduh:** [GitHub Releases](https://github.com/rizki-18/R18VPN/releases) — selalu ambil APK dari halaman rilis ini.
 
 ## Fitur
 
@@ -15,7 +15,7 @@ Aplikasi tunneling Android untuk SSH, Xray, dan SlowDNS dalam satu aplikasi. Con
 - Tes Ping semua config di jalur aslinya, Per-app Proxy, notifikasi status dengan tombol Putuskan, uji kecepatan, tema warna, catatan per config.
 - Sub-status alasan reconnect/berhenti di bawah header dan di notifikasi (mis. jaringan berubah, server tidak menjawab, akun ditolak atau expired) dengan hitung mundur jeda reconnect; tampil sama untuk config Lock dan Unlock, isi config Lock tetap tersembunyi di log.
 - Tampilan rapi: menu samping tanpa kolom dengan simbol yang jelas, editor config ringkas bertahap (kolom penting di atas, lanjutan dilipat), log berwarna, dan animasi halus.
-- Log otomatis mulai lagi sesudah 50 baris; banner server tanpa baris kosong, warna `(ms)` mengikuti hasil ping, log config terkunci tampil bersih tanpa titik-titik, dan akun SSH salah/expired langsung berhenti dengan pesan jelas lalu Disconnected. Respon server dan link banner tampil utuh, isi config terkunci tetap tersembunyi, dan baris Sending Payload log terkunci tampil tanpa titik dua tertinggal, dan link banner tampil utuh dengan garis miring dua.
+- Log otomatis mulai lagi sesudah 50 baris; jarak baris kosong di banner server dipertahankan, warna `(ms)` mengikuti hasil ping, log config terkunci tampil bersih tanpa titik-titik, dan akun SSH salah/expired langsung berhenti dengan pesan jelas lalu Disconnected. Respon server dan link banner tampil utuh, isi config terkunci tetap tersembunyi, dan baris Sending Payload log terkunci tampil tanpa titik dua tertinggal, dan link banner tampil utuh dengan garis miring dua.
 - DNS bawaan berotasi otomatis (1.1.1.1, 1.0.0.1, 8.8.8.8, 8.8.4.4) bila DNS utama mati atau lambat; isi manual di Settings tetap dihormati. Ada juga sakelar TCP No Delay dan bantuan contoh pengisian di editor config (isi bantuan tampil penuh dalam bahasa Inggris saat mode Inggris dipilih).
 - VPN berjalan IPv4 saja: IPv6 tidak diumumkan ke HP, jadi Chrome langsung memakai IPv4 dan situs seperti GitHub dan Google termuat utuh, tidak menggantung di jalur IPv6 yang tidak terjangkau.
 - Kartu status di atas log: nama config, durasi terhubung, ping terakhir, grafik kecepatan, laju dan total Unduh/Unggah. Log bisa difilter (Semua/Lolos/Awas/Gagal), dicari, dan ukuran fontnya diatur di Settings.
