@@ -2,9 +2,9 @@
 
 Aplikasi tunneling Android untuk SSH, Xray, dan SlowDNS dalam satu aplikasi. Config awal kosong — isi dengan akun dan config kamu sendiri.
 
-**Versi terbaru: v1.6.64 (build 112)** — **Unduh:** [R18VPN v1.6.64](https://github.com/rizki-18/R18VPN/releases/tag/v1.6.64) — selalu ambil APK (`R18VPN.apk`) dari halaman [GitHub Releases](https://github.com/rizki-18/R18VPN/releases) ini.
+**Versi terbaru: v1.6.65 (build 113)** — **Unduh:** [R18VPN v1.6.65](https://github.com/rizki-18/R18VPN/releases/tag/v1.6.65) — selalu ambil APK (`R18VPN.apk`) dari halaman [GitHub Releases](https://github.com/rizki-18/R18VPN/releases) ini.
 
-SHA-256 `R18VPN.apk` v1.6.64: `8165119a047195e2437acade37fa5c5751a9947419cf0fe485b2456b68d33484`
+SHA-256 `R18VPN.apk` v1.6.65: `86b998f817328c7085e3f403baf263a4cf2801b96cb7e2f5a75f468f9d907e12`
 
 Sidik jari SHA-256 sertifikat penandatangan: `45:36:B7:2F:B6:EF:21:8F:E9:BF:A7:99:73:05:25:35:72:B3:19:BF:75:DE:B1:26:E8:8B:68:8D:31:6C:76:45`
 
@@ -37,7 +37,9 @@ Sidik jari SHA-256 sertifikat penandatangan: `45:36:B7:2F:B6:EF:21:8F:E9:BF:A7:9
 - Editor SlowDNS punya kolom Port DNS (bawaan 53; port khusus wajib mode Manual dengan IP server tujuan), tanda mata untuk melihat/menyalin Key SlowDNS dan semua kolom password, dan badge versi menampilkan nomor build.
 - Perbaikan menyeluruh v1.6.49: ganti config tanpa celah trafik di luar VPN, ShareNet wajib password, SOCKS lokal ber-token per sesi, masking log Lock lebih rapat, istilah dan Pengaturan berkelompok yang rapi, Subdomain Finder berbatas dan bisa dibatalkan.
 
-## Perubahan v1.6.58–v1.6.64
+## Perubahan v1.6.58–v1.6.65
+
+- **v1.6.65** — Perbaikan audit: ShareNet mode SOCKS berfungsi lagi, password ShareNet dan akun Uji Bug tersimpan terenkripsi, DNS Tester memverifikasi jawaban resolver, Cek Host & Port menampilkan masa berlaku sertifikat, Subdomain Finder memakai index Common Crawl terbaru, What's my IP lewat HTTPS.
 
 - **v1.6.64** — Log ramah: ringkasan bahasa manusia di kartu status, tombol Salin ringkasan log (tanpa key/sandi/username), halaman Log lebih lega.
 - **v1.6.63** — Query SlowDNS gabungan: satu daftar Auto/TXT/DHCID/AAAA/NULL/NS/CNAME/MX/SRV/A untuk kedua mesin (R18 dan dnstt), scanner memprobe semua qtype dan memilih yang hidup, log probe ringkas satu baris. Server SlowDNS terbaru membutuhkan aplikasi versi ini atau lebih baru.
