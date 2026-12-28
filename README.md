@@ -68,4 +68,6 @@ Aplikasi ini alat tunneling; akun, server, dan bug adalah tanggung jawab pemakai
 
 Info akun dan aturan: https://r18vpn.eu.cc
 
+Lisensi: R18VPN adalah perangkat lunak proprietary (All Rights Reserved) — APK rilis resmi boleh dipakai apa adanya untuk keperluan pribadi; lihat [LICENSE](LICENSE).
+
 R18VPN by Rizki18
