@@ -25,7 +25,7 @@ Sidik jari SHA-256 sertifikat penandatangan: `45:36:B7:2F:B6:EF:21:8F:E9:BF:A7:9
 - Kartu status di atas log: nama config, durasi terhubung, ping terakhir, grafik kecepatan, laju dan total Unduh/Unggah. Ukuran font log diatur di Settings.
 - **Log ramah + Salin ringkasan log**: ringkasan bahasa sederhana (mis. terhubung via qtype apa, resolver mana, ping berapa; atau gejala gagal/putus beserta saran singkat) tampil di kartu status. Tombol Salin ringkasan log menyalin versi, mesin, Query, resolver, hasil probe, gejala, dan saran — tanpa key, kata sandi, username, dan log mentah — siap dibagikan saat minta bantuan.
 - **DNS Tester**: uji kecepatan resolver DNS dan pakai yang tercepat ke Settings. **Cek Host & Port**: resolusi IP plus uji TCP dan TLS/SNI. Bug hidup tercepat dari Tools Uji Bug dan hasil Payload Gen bisa langsung jadi config baru. What's my IP menampilkan ISP/kota/negara dan peringatan bila IP tunnel sama dengan IP asli.
-- **SlowDNS hanya dnstt, Query lengkap**: key SlowDNS 64 karakter hex. Daftar Query: Auto, SVCB, HTTPS, DNSKEY, TXT, DHCID, AAAA, NULL, NS, CNAME, MX, SRV, A. Auto memilih SVCB, HTTPS, DNSKEY, lalu TXT dan seterusnya, jadi jaringan yang menyaring TXT tetap bisa tembus. Config lama key 48 hex tidak didukung lagi, minta config baru key 64 hex. Pasangan servernya SlowDNS v4.7 satu binary gabungan.
+- **SlowDNS hanya dnstt, Query lengkap**: key SlowDNS 64 karakter hex. Daftar Query: Auto, SVCB, HTTPS, DNSKEY, TXT, DHCID, AAAA, NULL, NS, CNAME, MX, SRV, A. Auto memilih SVCB, HTTPS, DNSKEY, lalu TXT dan seterusnya, jadi jaringan yang menyaring TXT tetap bisa tembus. Config lama key 48 hex tidak didukung lagi, minta config baru key 64 hex. Pasangan servernya SlowDNS v4.7.1 satu binary.
 - **Tes UDP asli** sesudah terhubung: paket UDP sungguhan dikirim lewat tunnel dan hasilnya tampil satu baris di log, lolos beserta ms-nya atau gagal; gagal tes tidak memutus koneksi.
 - **IP endpoint manual** di editor SSH dan Xray: kosong berarti memakai Host seperti biasa; terisi IP server, aplikasi mendial IP itu lebih dulu sementara SNI dan header host tetap nama domain, berguna saat domain sulit dijangkau.
 - **Health score** ringkas di daftar config ("Sehat N", atau "Sehat -" bila belum ada data), dari riwayat berhasil/gagal connect dan ping terakhir.
@@ -38,7 +38,7 @@ Sidik jari SHA-256 sertifikat penandatangan: `45:36:B7:2F:B6:EF:21:8F:E9:BF:A7:9
 
 ## Perubahan v1.6.58–v1.6.69
 
-- **v1.6.69** — Query SlowDNS SVCB/HTTPS/DNSKEY lengkap, SlowDNS hanya dnstt key 64 hex, config lama 48 hex tidak didukung lagi. Pasangan server SlowDNS v4.7 satu binary gabungan.
+- **v1.6.69** — Query SlowDNS SVCB/HTTPS/DNSKEY lengkap, SlowDNS hanya dnstt key 64 hex, config lama 48 hex tidak didukung lagi. Pasangan server SlowDNS v4.7.1 satu binary.
 
 - **v1.6.66** — Sakelar Domain .id langsung (Xray) di Settings, bawaan menyala; peringatan sertifikat TLS di log jalur SSH; reconnect dibatasi lima kali gagal berturut-turut lalu berhenti sendiri.
 
