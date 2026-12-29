@@ -2,9 +2,9 @@
 
 Aplikasi tunneling Android untuk SSH, Xray, dan SlowDNS dalam satu aplikasi. Config awal kosong — isi dengan akun dan config kamu sendiri.
 
-**Versi terbaru: v1.6.66 (build 114)** — **Unduh:** [R18VPN v1.6.66](https://github.com/rizki-18/R18VPN/releases/tag/v1.6.66) — selalu ambil APK (`R18VPN.apk`) dari halaman [GitHub Releases](https://github.com/rizki-18/R18VPN/releases) ini.
+**Versi terbaru: v1.6.69 (build 117)** — **Unduh:** [R18VPN v1.6.69](https://github.com/rizki-18/R18VPN/releases/tag/v1.6.69) — selalu ambil APK (`R18VPN.apk`) dari halaman [GitHub Releases](https://github.com/rizki-18/R18VPN/releases) ini.
 
-SHA-256 `R18VPN.apk` v1.6.66: `37399f8394392c0b4dac035e92d7d5972576348c0b090a613d6bca2f6c182ef8`
+SHA-256 `R18VPN.apk` v1.6.69: `cd6ef6bf50d0a98e3f553c16daa194d718c48f6f831ad726499418489bd63049`
 
 Sidik jari SHA-256 sertifikat penandatangan: `45:36:B7:2F:B6:EF:21:8F:E9:BF:A7:99:73:05:25:35:72:B3:19:BF:75:DE:B1:26:E8:8B:68:8D:31:6C:76:45`
 
@@ -25,8 +25,7 @@ Sidik jari SHA-256 sertifikat penandatangan: `45:36:B7:2F:B6:EF:21:8F:E9:BF:A7:9
 - Kartu status di atas log: nama config, durasi terhubung, ping terakhir, grafik kecepatan, laju dan total Unduh/Unggah. Ukuran font log diatur di Settings.
 - **Log ramah + Salin ringkasan log**: ringkasan bahasa sederhana (mis. terhubung via qtype apa, resolver mana, ping berapa; atau gejala gagal/putus beserta saran singkat) tampil di kartu status. Tombol Salin ringkasan log menyalin versi, mesin, Query, resolver, hasil probe, gejala, dan saran — tanpa key, kata sandi, username, dan log mentah — siap dibagikan saat minta bantuan.
 - **DNS Tester**: uji kecepatan resolver DNS dan pakai yang tercepat ke Settings. **Cek Host & Port**: resolusi IP plus uji TCP dan TLS/SNI. Bug hidup tercepat dari Tools Uji Bug dan hasil Payload Gen bisa langsung jadi config baru. What's my IP menampilkan ISP/kota/negara dan peringatan bila IP tunnel sama dengan IP asli.
-- **SlowDNS dua mesin, satu daftar Query**: mesin dipilih dari panjang key (48 karakter hex = mesin R18, 64 karakter hex = mesin umum dnstt). Sejak v1.6.63 kedua mesin memakai daftar Query yang sama — Auto, TXT, DHCID, AAAA, NULL, NS, CNAME, MX, SRV, A — jadi mesin umum tidak lagi hanya TXT. Editor SlowDNS punya kolom **Resolver** (kosong = default provider+publik, `provider`/`public` = sumber itu saja, atau isi IP resolver sendiri) dan kolom **Query**; Auto memindai resolver+qtype tercepat tiap connect. Akun app-lock yang mengubah handshake dnstt tidak didukung.
-- **SlowDNS R18 jauh lebih cepat** (mesin v4.2–v4.6): DHCID kini dipakai otomatis dan diutamakan, poll downstream paralel, jawaban downstream ember besar sampai ±1100 byte dengan fallback otomatis ke ukuran lama bila jaringan memotong, dan ping jauh lebih rendah. **Penting:** server SlowDNS terbaru (qtype gabungan) membutuhkan aplikasi **v1.6.63 atau lebih baru**; sebaliknya qtype baru dan ember besar membutuhkan server pasangan terbaru (SlowDNS v4.6, terpasang lewat installer/upgrade SlowDNS atau upgrade Autoscript-vps) — tanpa itu aplikasi turun otomatis ke qtype/ukuran yang dijawab server. Khusus mesin R18, aplikasi dan server sebaiknya naik bersamaan; config lama (key dan domain) tetap berlaku.
+- **SlowDNS hanya dnstt, Query lengkap**: key SlowDNS 64 karakter hex. Daftar Query: Auto, SVCB, HTTPS, DNSKEY, TXT, DHCID, AAAA, NULL, NS, CNAME, MX, SRV, A. Auto memilih SVCB, HTTPS, DNSKEY, lalu TXT dan seterusnya, jadi jaringan yang menyaring TXT tetap bisa tembus. Config lama key 48 hex tidak didukung lagi, minta config baru key 64 hex. Pasangan servernya SlowDNS v4.7 satu binary gabungan.
 - **Tes UDP asli** sesudah terhubung: paket UDP sungguhan dikirim lewat tunnel dan hasilnya tampil satu baris di log, lolos beserta ms-nya atau gagal; gagal tes tidak memutus koneksi.
 - **IP endpoint manual** di editor SSH dan Xray: kosong berarti memakai Host seperti biasa; terisi IP server, aplikasi mendial IP itu lebih dulu sementara SNI dan header host tetap nama domain, berguna saat domain sulit dijangkau.
 - **Health score** ringkas di daftar config ("Sehat N", atau "Sehat -" bila belum ada data), dari riwayat berhasil/gagal connect dan ping terakhir.
@@ -37,7 +36,9 @@ Sidik jari SHA-256 sertifikat penandatangan: `45:36:B7:2F:B6:EF:21:8F:E9:BF:A7:9
 - Editor SlowDNS punya kolom Port DNS (bawaan 53; port khusus wajib mode Manual dengan IP server tujuan), tanda mata untuk melihat/menyalin Key SlowDNS dan semua kolom password, dan badge versi menampilkan nomor build.
 - Perbaikan menyeluruh v1.6.49: ganti config tanpa celah trafik di luar VPN, ShareNet wajib password, SOCKS lokal ber-token per sesi, masking log Lock lebih rapat, istilah dan Pengaturan berkelompok yang rapi, Subdomain Finder berbatas dan bisa dibatalkan.
 
-## Perubahan v1.6.58–v1.6.66
+## Perubahan v1.6.58–v1.6.69
+
+- **v1.6.69** — Query SlowDNS SVCB/HTTPS/DNSKEY lengkap, SlowDNS hanya dnstt key 64 hex, config lama 48 hex tidak didukung lagi. Pasangan server SlowDNS v4.7 satu binary gabungan.
 
 - **v1.6.66** — Sakelar Domain .id langsung (Xray) di Settings, bawaan menyala; peringatan sertifikat TLS di log jalur SSH; reconnect dibatasi lima kali gagal berturut-turut lalu berhenti sendiri.
 
